@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Say goodbye to 2025</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="stage-countdown">
+  <!-- 0:00-0:38 照片回顾层 -->
+  <div class="slideshow" id="slideshow" aria-hidden="true">
+    <img class="slide" id="slideA" alt="" />
+    <img class="slide" id="slideB" alt="" />
+  </div>
+
+  <!-- 烟花层（0:39 开始显示） -->
+  <div class="fireworks" id="fireworks"></div>
+
+  <main class="ui">
+    <!-- 倒计时阶段 -->
+    <section class="card" id="countdownCard">
+      <div class="title bilingual">
+        <span class="zh">距离新年还有</span>
+        <span class="sep"> / </span>
+        <span class="en">Time left</span>
+      </div>
+
+      <div class="time" id="timeText">--:--:--</div>
+
+      <div class="sub bilingual" id="dateHint">
+        <span class="zh">目标时间：</span><span class="en">Target:</span>
+        <span id="targetText">--</span>
+      </div>
+
+      <button class="btn" id="armBtn">
+        <span class="zh">开始</span>
+        <span class="sep"> / </span>
+        <span class="en">Start</span>
+      </button>
+
+      <div class="tip bilingual" id="tipText"></div>
+    </section>
+
+    <!-- 爆发阶段文案 -->
+    <section class="letter" id="letter" aria-hidden="true">
+      <div class="letter-inner">
+        <div class="letter-title bilingual">
+          <span class="zh">新年快乐！</span>
+          <span class="sep"> / </span>
+          <span class="en">Happy New Year!</span>
+        </div>
+
+        <div class="letter-body" id="letterText"></div>
+
+        <!-- 兜底音乐按钮：纯图标 -->
+        <button class="btn icon" id="playBtn" style="display:none;" aria-label="Play music">
+          <span aria-hidden="true">🎵</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- fireworks-js CDN（UMD） -->
+  <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.x/dist/index.umd.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
